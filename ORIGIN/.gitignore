@@ -1,0 +1,8 @@
+# The repository root ignores *.csproj (Unity-generated). Keep the stand-alone test project.
+!Tests/CoreTests.csproj
+Tests/bin/
+Tests/obj/
+
+# Python
+__pycache__/
+*.pyc
