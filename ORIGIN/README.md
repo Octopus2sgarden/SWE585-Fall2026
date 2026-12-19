@@ -54,7 +54,7 @@ Tests/                            Core logic tests that run without Unity (dotne
 Tools/                            Python scripts that turn profiling CSVs into tables and charts
 profiling/                        Raw profiling data (per-frame CSVs and summaries)
 Docs/                             Solvability report, asset guide, original Turkish README
-Report/                           Final report (performance and technical challenge), charts, screenshots
+Report/                           Final report (Word + PDF), charts, screenshots
 ```
 
 ## Tests
@@ -68,7 +68,7 @@ The tests check the rotation maths, that a layer returns after 4 turns, that the
 
 ## Credits and honesty note
 
-- **Design, rules and puzzle layout, playtesting and tuning, running the profiling experiments and interpreting them:** Seda.
+- **Design, rules and puzzle layout, playtesting and tuning, running the profiling experiments and interpreting them:** Seda Gunes.
 - **Code:** written with AI assistance (Claude, by Anthropic), directed and reviewed by Seda.
 - **Inspiration:** the film *Cube* (1997). The idea is changed: there is no death, the layers turn on a fixed rhythm, and the goal is exploration.
 - All sounds, textures and paintings are generated procedurally in code. No third-party assets are included.
