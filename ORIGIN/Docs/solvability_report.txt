@@ -1,0 +1,43 @@
+Layout: Origin3 (easier tuning, 2026-12-08: turn every 18 s instead of 30 s, rhythm doors open 14 s instead of 8 s)
+Checked with Tests (dotnet run): ALL TESTS PASSED. Timings do not change the graph, so the result is the same as before.
+
+Solvable: True
+Cycle period: 12 rotations
+All keys reachable from start: True
+Rooms that can never reach the start room: none
+Soft-lock states reachable from start: 0
+Shortest full run waits through 2 rotations, 34 moves:
+  door East to B-South
+  door East to B-SouthEast
+  climb ladder to M-SouthEast
+  door West to M-South
+  door West to M-SouthWest
+  door North to M-West
+  one-way door North to M-NorthWest  [key fragment]
+  drop through hatch to B-NorthWest
+  door South to B-West
+  door South to Start
+  door East to B-South
+  door East to B-SouthEast
+  climb ladder to M-SouthEast
+  door North to M-East
+  climb ladder to T-East
+  door West to T-Center
+  door South to T-South
+  door West to T-SouthWest
+  door North to T-West
+  door North to T-NorthWest  [key fragment]
+  door South to T-West
+  door South to T-SouthWest
+  drop through hatch to M-SouthWest
+  drop through hatch to Start
+  door East to B-South
+  door East to B-SouthEast
+  door North to B-East
+  wait for 2 turn(s)
+  rhythm door East to B-NorthEast  [key fragment]
+  rhythm door West to B-East
+  door West to B-SouthEast
+  door North to B-South
+  door North to Start
+  insert the 3 fragments and open the exit
